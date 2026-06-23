@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>YT AutoSkip</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="panel">
+    <header class="panel__header">
+      <div class="brand">
+        <svg class="brand__mark" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M5 5L13 12L5 19" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M13 5L21 12L13 19" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.45"/>
+        </svg>
+        <div class="brand__text">
+          <span class="brand__name">YT AutoSkip</span>
+          <span class="brand__tag">personal-use ad skipper</span>
+        </div>
+      </div>
+
+      <button id="powerToggle" class="power" type="button" role="switch" aria-checked="true" aria-label="Toggle auto-skip">
+        <span class="power__track">
+          <span class="power__thumb"></span>
+        </span>
+      </button>
+    </header>
+
+    <section class="status" id="statusBanner" data-state="on">
+      <span class="status__dot"></span>
+      <span class="status__label" id="statusLabel">Watching for ads</span>
+    </section>
+
+    <section class="stats">
+      <div class="stat">
+        <span class="stat__value" id="statAdsSkipped">0</span>
+        <span class="stat__label">ads skipped</span>
+      </div>
+      <div class="stat__divider" aria-hidden="true"></div>
+      <div class="stat">
+        <span class="stat__value" id="statTimeSaved">0:00</span>
+        <span class="stat__label">time saved</span>
+      </div>
+    </section>
+
+    <section class="options">
+      <label class="option">
+        <span class="option__text">
+          <span class="option__title">Fast-forward unskippable</span>
+          <span class="option__desc">Seeks past ads with no skip button</span>
+        </span>
+        <input type="checkbox" id="ffwdToggle" class="option__checkbox" />
+      </label>
+
+      <div class="options__divider" aria-hidden="true"></div>
+
+      <div class="option option--config">
+        <span class="option__text">
+          <span class="option__title">Remote selector config</span>
+          <span class="option__desc">Optional URL for selector updates without reinstalling</span>
+        </span>
+      </div>
+      <div class="config-row">
+        <input
+          type="url"
+          id="remoteConfigUrl"
+          class="config-row__input"
+          placeholder="https://example.com/selectors.json"
+          autocomplete="off"
+          spellcheck="false"
+        />
+        <button id="saveConfigBtn" class="config-row__btn" type="button">Save</button>
+      </div>
+      <div class="config-row__meta" id="configMeta">Using bundled defaults</div>
+    </section>
+
+    <footer class="panel__footer">
+      <button id="resetStatsBtn" class="link-btn" type="button">Reset stats</button>
+      <a class="link-btn" href="https://github.com/" id="githubLink" target="_blank" rel="noopener">View on GitHub</a>
+    </footer>
+  </div>
+
+  <script src="../browser-polyfill.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
