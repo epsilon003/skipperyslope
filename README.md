@@ -116,7 +116,3 @@ straightforward option. If you want broader ad-blocking with more
 engineering resources behind maintaining it against YouTube's
 countermeasures, a browser like Brave or Firefox + uBlock Origin will be more
 durable than any single unpacked extension.
-
-## License
-
-MIT — see [LICENSE](LICENSE).
