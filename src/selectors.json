@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "updated": "2026-06-23",
+  "skipButtonSelectors": [
+    ".ytp-ad-skip-button",
+    ".ytp-ad-skip-button-modern",
+    ".ytp-ad-skip-button-container button",
+    "button.ytp-ad-skip-button-modern",
+    "button.ytp-skip-ad-button",
+    "[class*='ytp-ad-skip-button']",
+    ".videoAdUiSkipButton"
+  ],
+  "overlayCloseSelectors": [
+    ".ytp-ad-overlay-close-button",
+    ".ytp-ad-overlay-close-icon",
+    ".ytp-ad-overlay-container .close-button"
+  ],
+  "adIndicatorSelectors": [
+    ".ad-showing",
+    ".ytp-ad-player-overlay",
+    ".ytp-ad-text"
+  ],
+  "muteAdsSelectors": [
+    ".ytp-ad-player-overlay-instream-info"
+  ]
+}
